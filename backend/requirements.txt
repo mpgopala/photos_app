@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+Pillow
+face_recognition
+numpy
+python-dateutil
+pytest
+httpx
